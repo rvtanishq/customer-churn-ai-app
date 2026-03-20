@@ -84,8 +84,7 @@ st.markdown("""
 /* different keywords */
 .keyword:nth-child(6) { left: 10%; top: 90%; animation-delay: 0s; }
 .keyword:nth-child(7) { left: 30%; top: 75%; animation-delay: 3s; }
-.keyword:nth-child(8) { left: 55%; top: 60%; animation-delay: 6s; }
-.keyword:nth-child(9) { left: 80%; top: 45%; animation-delay: 9s; }
+.keyword:nth-child(9) { left: 80%; top: 45%; animation-delay: 6s; }
 
 /* keyword animation */
 @keyframes floatText {
@@ -108,7 +107,6 @@ h1, h2, h3, p, label {
 <div class="stream"></div>
 <div class="stream"></div>
 <div class="stream"></div>
-<div class="stream"></div>
 
 <!-- Core -->
 <div class="core"></div>
@@ -116,7 +114,6 @@ h1, h2, h3, p, label {
 <!-- Keywords -->
 <div class="keyword">Churn</div>
 <div class="keyword">Prediction</div>
-<div class="keyword">AI Model</div>
 <div class="keyword">Customer Risk</div>
 
 
