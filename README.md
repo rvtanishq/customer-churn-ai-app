@@ -67,9 +67,7 @@ streamlit run app.py
 
 ## 🌐 Live Demo
 
-(Will add after deployment)
-
----
+https://customer-churn-ai-app-ujrj8rk34fchwacp7tp45x.streamlit.app/
 
 ## 📊 Dataset
 
